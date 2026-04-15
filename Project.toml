@@ -1,0 +1,7 @@
+name = "ReadSparse"
+uuid = "781e6c82-cd69-472d-a124-41b5f63d93e7"
+authors = ["Will Pazner <will.e.p@gmail.com>"]
+version = "0.1.0"
+
+[deps]
+SparseArrays = "2f01184e-e22b-5df5-ae63-d93ebab69eaf"
